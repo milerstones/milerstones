@@ -1,0 +1,10 @@
+.announcement-bar {
+    background-color: #0073aa;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    top: 0;
+    width: 100%;
+    z-index: 99999;
+}
